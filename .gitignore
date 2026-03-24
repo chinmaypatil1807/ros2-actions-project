@@ -1,0 +1,32 @@
+# ROS2 build artifacts — never commit these
+build/
+install/
+log/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+.eggs/
+dist/
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# ROS2 log files
+*.log
+rosout*
+
+# Colcon
+.colcon_workspace
+src/my_first_pkg/
+src/test_workspace/

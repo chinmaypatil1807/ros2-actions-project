@@ -1,0 +1,7 @@
+int32 target_count
+---
+string status
+int32 final_count
+---
+int32 current_count
+float32 completion_percentage
